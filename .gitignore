@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Playwright outputs
+test-results/
+playwright-report/
+playwright-traces/
+playwright/.cache/
+
+# Downloads (from PDF export tests, etc.)
+downloads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+
+# Build artifacts
+dist/
+build/
+
+# Claude Code (local session data)
+.claude/
